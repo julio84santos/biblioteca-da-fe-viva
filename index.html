@@ -347,7 +347,7 @@ details summary::-webkit-details-marker{display:none}
 <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4v7h7v4h-7v9h-4v-9H3V9h7z" fill="#8A6417"/></svg>
 <h2 class="h2" style="color:#101B3F;font-size:36px">Espere! Leve a Biblioteca completa por R$ 25,90</h2>
 <p style="margin:0">Três combos e quatro bônus, em PDF, por um valor menor. Só nesta tela.</p>
-<a class="btn" href="https://pay.cakto.com.br/ezemw36_1442591" style="width:100%">Quero por R$ 25,90</a>
+<a class="btn" href="https://pay.cakto.com.br/krym2yc" style="width:100%">Quero por R$ 25,90</a>
 <button id="closepop" style="background:none;border:none;color:#6B6585;font-size:15px;text-decoration:underline;cursor:pointer;min-height:44px;font-family:inherit">Não, obrigado</button>
 </div>
 </div>
@@ -357,7 +357,7 @@ details summary::-webkit-details-marker{display:none}
 <script>
 (function(){var seen=false,p=document.getElementById('popup');
 function show(){if(seen)return;seen=true;p.style.display='flex'}
-/* pop-up de saida desativado ate existir a oferta R$ 25,90 */
+document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0&&window.innerWidth>720)show()});
 document.getElementById('closepop').addEventListener('click',function(){p.style.display='none'});
 p.addEventListener('click',function(e){if(e.target===p)p.style.display='none'});
 })();
